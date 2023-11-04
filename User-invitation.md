@@ -16,7 +16,7 @@
 
 6. Send generated code to user over communication channel you prefer.
 
-# Invitation code activation
+# Invitation code activation for existing account
 1. Go to profile
 <img width="1084" alt="Screenshot 2023-11-04 at 20 24 15" src="https://github.com/HereTrix/strings_repository/assets/3414490/57cbba9e-ce58-46e7-b37f-ed803cfd6c65">
 
@@ -25,3 +25,15 @@
 
 3. Enter invitation code end click "Save" button
 <img width="986" alt="Screenshot 2023-11-04 at 20 25 32" src="https://github.com/HereTrix/strings_repository/assets/3414490/c93abac3-d4f6-4a47-b44e-b6b913b2d98e">
+
+# Invitation code activation without account
+1. Go to login page
+<img width="363" alt="Screenshot 2023-11-04 at 20 27 16" src="https://github.com/HereTrix/strings_repository/assets/3414490/0c6691ec-1ebb-43d1-8f6c-5a81a6fbde3b">
+
+2. Click "Activate user" button
+<img width="776" alt="Screenshot 2023-11-04 at 20 28 15" src="https://github.com/HereTrix/strings_repository/assets/3414490/e7027ee2-b90b-4efa-b2cd-1529e2d71c05">
+
+3. Enter data and click "Activate"
+
+4. Go to login page and login with Login and Password from previous page
+
