@@ -16,3 +16,4 @@ Each key represents unique name. It will be used for each language for translati
 <img width="502" alt="Screenshot 2023-11-04 at 19 49 51" src="https://github.com/HereTrix/strings_repository/assets/3414490/17d10e0d-fc44-40ae-b13e-0d5731c67271">
 
 5. Add tags to separate platforms, screens or services.
+<img width="959" alt="Screenshot 2023-11-04 at 19 51 45" src="https://github.com/HereTrix/strings_repository/assets/3414490/65feb768-198d-4147-893b-c647a542ad40">
