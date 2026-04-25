@@ -23,7 +23,7 @@
 2. Select "Project activation" section
 <img width="979" alt="Screenshot 2023-11-04 at 20 24 54" src="https://github.com/HereTrix/strings_repository/assets/3414490/68761ba7-eba4-4ba2-bd22-d2c3f14610d6">
 
-3. Enter invitation code end click "Save" button
+3. Enter invitation code and click "Save" button
 <img width="986" alt="Screenshot 2023-11-04 at 20 25 32" src="https://github.com/HereTrix/strings_repository/assets/3414490/c93abac3-d4f6-4a47-b44e-b6b913b2d98e">
 
 # Invitation code activation without account

@@ -18,6 +18,6 @@ Each key represents unique name. It will be used for each language for translati
 5. Click "Add" button.
 <img width="505" alt="Screenshot 2024-06-07 at 16 34 11" src="https://github.com/HereTrix/strings_repository/assets/3414490/656bcc10-9aaf-4cdd-91a1-aba44575c470">
 
-5. Add tags to separate platforms, screens or services.
+6. Add tags to separate platforms, screens or services.
 <img width="1130" alt="Screenshot 2024-06-07 at 16 34 29" src="https://github.com/HereTrix/strings_repository/assets/3414490/789daa53-7c9e-4214-9856-e57c2020d630">
 
